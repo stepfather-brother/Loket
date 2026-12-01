@@ -12,8 +12,8 @@
 <meta property="og:site_name" content="LOKET13">
 <meta property="og:locale" content="id_ID">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" href="logo-loket.png">
-<link rel="apple-touch-icon" href="logo-loket.png">
+<link rel="icon" type="image/webp" href="logo-loket.webp">
+<link rel="apple-touch-icon" href="logo-loket.webp">
 <link rel="preload" as="image" href="qris.png" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -33,32 +33,23 @@
   --card:#F4F6FA;
   --page:#fff;
   --danger:#EF4444;
-  --gold:#d4af37;
   --font:'Poppins',sans-serif;
 }
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;font-family:var(--font);-webkit-tap-highlight-color:transparent}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{
-  min-height:100vh;
-  background:linear-gradient(180deg,#f8f6f0 0%,#eef2f7 100%);
-  color:var(--ink);padding-bottom:34px;
-  transition:opacity .28s ease;animation:pageIn .3s ease;
-}
+body{min-height:100vh;background:linear-gradient(180deg,#f8f6f0 0%,#eef2f7 100%);color:var(--ink);padding-bottom:34px;transition:opacity .28s ease;animation:pageIn .3s ease}
 @keyframes pageIn{from{opacity:0}}
 body.fade-out{opacity:0}
 body.no-scroll{overflow:hidden!important}
 img{display:block;max-width:100%}
 button,a{-webkit-tap-highlight-color:transparent}
 a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #4b86f4;outline-offset:3px}
-
 .container{width:100%;max-width:1280px;min-height:100vh;margin:0 auto;background:var(--page);box-shadow:0 0 55px rgba(36,49,70,.10)}
 .app-header{position:sticky;top:0;z-index:1000;background:var(--page);box-shadow:0 2px 10px rgba(0,0,0,.03)}
-
 .site-header{height:82px;padding:0 max(22px,calc((100% - 1280px)/2));display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);gap:16px}
 .brand{display:inline-flex;align-items:center;text-decoration:none}
 .brand img{height:clamp(30px,4vw,43px);width:auto}
 .language{display:inline-flex;align-items:center;border:0;border-radius:28px;background:#f5f6f9;padding:12px 16px;color:#20232a;font-family:var(--font);font-size:14px;font-weight:700;white-space:nowrap}
-
 .steps{min-height:76px;display:flex;align-items:center;justify-content:center;gap:clamp(10px,3vw,38px);padding:14px 18px;border-bottom:1px solid var(--line);color:#a9b2c1;overflow-x:auto;scrollbar-width:none}
 .steps::-webkit-scrollbar{display:none}
 .step{display:flex;align-items:center;gap:10px;white-space:nowrap;font-size:14px}
@@ -68,14 +59,11 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #4b86
 .step.completed{color:#4B5563;font-weight:600}
 .step.completed .step-number{border-color:var(--blue);color:var(--blue);background:#eef4ff}
 .step-chevron{font-size:25px;color:#aeb8c7;flex-shrink:0}
-
 .content{padding:25px max(22px,calc((100% - 1280px)/2)) 34px}
 .page-title{font-size:clamp(20px,2vw,26px);font-weight:800;color:var(--navy)}
 .page-subtitle{font-size:13px;color:var(--muted);margin:6px 0 22px;line-height:1.5}
-
 .layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
 .col-left,.col-right{display:flex;flex-direction:column;gap:16px;min-width:0}
-
 .card{background:var(--page);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 4px 15px rgba(0,0,0,.03)}
 .order-label,.total-label{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:1.2px;color:#929aaa}
 .order-id{margin-top:3px;color:var(--blue-soft);font-weight:800;font-size:13px;font-family:monospace;word-break:break-all}
@@ -84,19 +72,11 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #4b86
 .detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px 14px;margin-top:15px;padding-top:15px;border-top:1px solid var(--line)}
 .detail-item{font-size:10px;color:#929aaa;text-transform:uppercase;letter-spacing:.5px;line-height:1.35}
 .detail-item span{display:block;color:#273347;font-weight:700;font-size:13px;margin-top:3px;word-break:break-word;text-transform:none;letter-spacing:0}
-
 .timer-box{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 16px;border:1px solid #ead9a9;border-radius:15px;background:linear-gradient(135deg,#fffef9,#fff8e6)}
 .timer-label{font-size:11px;font-weight:700;color:#8a6b25}
 .timer{font-size:24px;font-weight:800;color:#b17a19;letter-spacing:1.5px;font-variant-numeric:tabular-nums}
 .timer.urgent{color:var(--danger)}
-
-.qris-frame{
-  width:100%;max-width:370px;margin:0 auto;padding:20px 16px;position:relative;
-  border-radius:20px;
-  background:linear-gradient(160deg,#173c72 0%,#0f2e5c 100%);
-  border:1px solid rgba(212,175,55,.5);
-  box-shadow:0 12px 28px rgba(12,43,86,.18);
-}
+.qris-frame{width:100%;max-width:370px;margin:0 auto;padding:20px 16px;position:relative;border-radius:20px;background:linear-gradient(160deg,#173c72 0%,#0f2e5c 100%);border:1px solid rgba(212,175,55,.5);box-shadow:0 12px 28px rgba(12,43,86,.18)}
 .qris-frame::before{content:"";position:absolute;inset:7px;border:1px solid rgba(244,217,138,.18);border-radius:14px;pointer-events:none}
 .qris-frame-header{display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:14px;padding-bottom:12px;border-bottom:1px solid rgba(244,217,138,.25);position:relative;z-index:1}
 .qris-frame-logo{height:25px;width:auto;display:block;background:#fff;border-radius:6px;padding:2px;flex-shrink:0}
@@ -117,10 +97,8 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #4b86
 .qris-frame-nmid{font-size:8px;color:rgba(255,255,255,.55);font-weight:500;letter-spacing:.3px}
 .qris-frame-methods{display:flex;gap:9px;color:rgba(244,217,138,.7)}
 .qris-frame-methods svg{width:12px;height:12px}
-
 .scan-hint{font-size:11.5px;color:var(--muted);display:flex;align-items:flex-start;justify-content:center;gap:8px;text-align:left;line-height:1.55;padding:0 4px}
 .scan-hint svg{width:16px;height:16px;color:var(--muted);flex-shrink:0;margin-top:1px}
-
 .upload-area{border:1.5px dashed #b7bfd0;border-radius:17px;padding:24px 16px;text-align:center;cursor:pointer;background:linear-gradient(180deg,#fff,#f7f8fa);transition:.25s;display:block}
 .upload-area:hover{transform:translateY(-2px);border-color:var(--blue-soft);box-shadow:0 8px 22px rgba(53,97,255,.08)}
 .vh-file{position:absolute;width:1px;height:1px;margin:-1px;padding:0;border:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
@@ -145,12 +123,10 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #4b86
 .submit-btn svg{width:15px;height:15px;flex-shrink:0}
 .submit-btn:hover:not(:disabled){transform:translateY(-1px);box-shadow:0 11px 25px rgba(53,97,255,.3)}
 .submit-btn:disabled{opacity:.48;cursor:not-allowed;box-shadow:none}
-
 .site-footer{margin-top:20px;padding:24px 20px 35px;text-align:center;color:var(--ink);border-top:1px solid var(--line)}
 .footer-brand{display:flex;justify-content:center;margin-bottom:14px}
 .footer-logo{height:26px;width:auto;display:block}
 .copyright-text{margin:0;font-size:13px;color:#697386;font-weight:500}
-
 .loading-overlay{visibility:hidden;opacity:0;position:fixed;inset:0;background:rgba(16,43,87,.42);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);z-index:99999;display:flex;justify-content:center;align-items:center;padding:18px;transition:.35s}
 .loading-overlay.active{visibility:visible;opacity:1}
 .loading-content{max-width:420px;width:100%;max-height:calc(100vh - 36px);overflow-y:auto;background:#fffdf9;padding:28px 21px;border-radius:25px;box-shadow:0 25px 70px rgba(15,37,70,.25);border:1px solid #eee5d4;text-align:center}
@@ -184,7 +160,6 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #4b86
 .loading-time{margin-top:8px;font-size:10px;color:#7b8494;font-family:monospace;letter-spacing:1px}
 .toast{position:fixed;bottom:110px;left:50%;transform:translateX(-50%) translateY(10px);background:#121318;color:#fff;padding:12px 20px;border-radius:10px;font-size:12px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:1100;max-width:90%;text-align:center;box-shadow:0 8px 24px rgba(0,0,0,.25);line-height:1.45}
 .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
-
 @media(max-width:1023px){
   .layout{grid-template-columns:1fr}
   .qris-frame{max-width:340px}
@@ -260,7 +235,6 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #4b86
   <symbol id="i-mobile" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></g></symbol>
   <symbol id="i-wallet" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12V7H5a2 2 0 0 1 0-4h14v4"/><path d="M3 5v14a2 2 0 0 0 2 2h16v-5"/><path d="M18 12a2 2 0 0 0 0 4h4v-4z"/></g></symbol>
   <symbol id="i-bank" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="22" x2="21" y2="22"/><line x1="6" y1="18" x2="6" y2="11"/><line x1="10" y1="18" x2="10" y2="11"/><line x1="14" y1="18" x2="14" y2="11"/><line x1="18" y1="18" x2="18" y2="11"/><polygon points="12 2 20 7 4 7"/></g></symbol>
-  <symbol id="i-qrcode" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="8" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/><path d="M13 13h3v3h-3z"/><path d="M18 13h3v3h-3z"/><path d="M13 18h3v3h-3z"/><path d="M18 18h3v3h-3z"/></g></symbol>
   <symbol id="i-upload" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14.9A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.24"/><path d="M12 12v9"/><path d="m16 16-4-4-4 4"/></g></symbol>
   <symbol id="i-circle-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8.5 12.2 2.4 2.4 4.6-4.7"/></g></symbol>
   <symbol id="i-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></g></symbol>
@@ -276,10 +250,9 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #4b86
 <div class="container">
   <header class="app-header">
     <div class="site-header">
-      <a href="tiket.html" class="brand" id="backHome" aria-label="LOKET13 - kembali ke halaman tiket"><img src="logo-loket.png" alt="LOKET13" decoding="async"></a>
+      <a href="tiket.html" class="brand" id="backHome" aria-label="LOKET13 - kembali ke halaman tiket"><img src="logo-loket.webp" alt="LOKET13" decoding="async"></a>
       <span class="language" aria-label="Bahasa Indonesia">🇮🇩 ID</span>
     </div>
-
     <nav class="steps" aria-label="Tahapan pemesanan">
       <div class="step completed"><span class="step-number">1</span><span class="step-label">Pilih Kategori</span></div>
       <span class="step-chevron" aria-hidden="true">›</span>
@@ -317,7 +290,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #4b86
 
         <section class="qris-frame" aria-label="QRIS pembayaran">
           <div class="qris-frame-header">
-            <img src="logo-loket.png" alt="Logo penyelenggara ticketing" class="qris-frame-logo" decoding="async" onerror="this.style.display='none'">
+            <img src="logo-loket.webp" alt="Logo penyelenggara ticketing" class="qris-frame-logo" decoding="async" onerror="this.style.display='none'">
             <span class="qris-frame-brand">TOTO</span>
           </div>
           <div class="qris-frame-body">
@@ -377,7 +350,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #4b86
     </div>
 
     <footer class="site-footer">
-      <div class="footer-brand"><img src="logo-loket.png" alt="LOKET13" class="footer-logo" loading="lazy" decoding="async"></div>
+      <div class="footer-brand"><img src="logo-loket.webp" alt="LOKET13" class="footer-logo" loading="lazy" decoding="async"></div>
       <p class="copyright-text">&copy; 2026 LOKÉT. All Rights Reserved.</p>
     </footer>
   </main>
@@ -477,15 +450,53 @@ function toast(msg) {
 const padZero = n => n < 10 ? '0' + n : '' + n;
 const formatTime = sec => padZero(Math.floor(sec / 60)) + ':' + padZero(sec % 60);
 
-document.getElementById('backHome').addEventListener('click', e => {
+$('backHome').addEventListener('click', e => {
   if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
   e.preventDefault();
   fadeTo('tiket.html');
 });
 
+const CUSTOMER_KEY = 'loket-customer';
+const PEMESAN_KEY = 'data_pemesan';
+
+function readLocalCustomer() {
+  for (const store of [localStorage, sessionStorage]) {
+    for (const key of [CUSTOMER_KEY, PEMESAN_KEY]) {
+      try {
+        const parsed = JSON.parse(store.getItem(key) || 'null');
+        if (parsed && parsed.cart && Array.isArray(parsed.cart.items) && parsed.cart.items.length) return parsed;
+      } catch {}
+    }
+  }
+  return {};
+}
+
+function orderFromCart(c) {
+  if (!c || !Array.isArray(c.items) || !c.items.length) return null;
+  const items = c.items.map(i => ({
+    name: i.name || i.jenis,
+    qty: Number(i.qty) || 0,
+    price: Number(i.price !== undefined ? i.price : i.harga) || 0
+  }));
+  const subtotal = Number(c.totalPrice !== undefined ? c.totalPrice : c.subtotal) || items.reduce((s, i) => s + i.qty * i.price, 0);
+  return {
+    items,
+    totalQty: Number(c.totalQty) || items.reduce((s, i) => s + i.qty, 0),
+    subtotal
+  };
+}
+
 let customer = {};
-try { customer = window.ArtatixSync.readCustomer() || {}; } catch { customer = {}; }
-const canonicalOrder = window.ArtatixSync.readOrder();
+try { customer = window.ArtatixSync && window.ArtatixSync.readCustomer ? window.ArtatixSync.readCustomer() || {} : {}; } catch {}
+let canonicalOrder = null;
+try { canonicalOrder = window.ArtatixSync && window.ArtatixSync.readOrder ? window.ArtatixSync.readOrder() : null; } catch {}
+
+const localCustomer = readLocalCustomer();
+const localOrder = orderFromCart(localCustomer.cart);
+if (!canonicalOrder) canonicalOrder = localOrder;
+if (!customer.cart || !Array.isArray(customer.cart.items) || !customer.cart.items.length) {
+  if (localOrder) customer = { ...customer, ...localCustomer };
+}
 const savedCart = customer.cart || {};
 const cartItems = Array.isArray(savedCart.items) ? savedCart.items : [];
 const cart = canonicalOrder ? {
@@ -493,6 +504,7 @@ const cart = canonicalOrder ? {
   totalQty: canonicalOrder.totalQty,
   totalPrice: canonicalOrder.subtotal
 } : { items: [], totalQty: 0, totalPrice: 0 };
+
 if (cartItems.length && cartItems.reduce((s, i) => s + Number(i.qty || 0) * Number(i.harga ?? i.price ?? 0), 0) !== cart.totalPrice) {
   toast('Total pesanan tidak cocok. Silakan kembali ke formulir dan periksa pesanan.');
   setTimeout(() => fadeTo('form.html'), 1500);
@@ -516,7 +528,9 @@ try {
 } catch {}
 $('orderId').textContent = orderId;
 
-const totalStr = window.ArtatixSync.money(cart.totalPrice);
+const totalStr = (window.ArtatixSync && typeof window.ArtatixSync.money === 'function')
+  ? window.ArtatixSync.money(cart.totalPrice)
+  : 'Rp' + Number(cart.totalPrice).toLocaleString('id-ID');
 const jenisText = cart.items.map(i => i.jenis).filter(Boolean).join(', ') || '-';
 $('total').textContent = totalStr;
 $('qrisTotalAmount').textContent = totalStr;
